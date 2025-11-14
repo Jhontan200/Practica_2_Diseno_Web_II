@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 8</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.js"
+        integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="ejercicio_8.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <a href="../index.html" class="volver-btn">Volver al Menú</a>
+    <section>
+        <h1>Ejercicio 8 - Formulario Dinámico y Visualización de Código</h1>
+
+        <div class="controles">
+            <button id="btn-crear-formulario">Crear Formulario</button>
+            <button id="btn-mostrar-html" disabled>Mostrar Código HTML</button>
+        </div>
+
+        <div id="contenedor-formulario">
+            <p class="instruccion">Presiona el botón "Crear Formulario" para comenzar.</p>
+        </div>
+
+        <div id="contenedor-codigo">
+            <h2>Estructura HTML del Formulario Creado:</h2>
+            <div id="editor-codigo-wrapper">
+                <button id="btn-copiar" class="btn-utilidad">
+                    <span class="icono-copy">📄</span> Copiar
+                </button>
+                <div id="codigo-html" role="textbox"></div>
+            </div>
+        </div>
+
+    </section>
+    <script src="ejercicio_8.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 2 - Ocultar y Mostrar los "li" de dos listas</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.js"
+        integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="ejercicio2.css">
+</head>
+
+<body>
+    <a href="../index.html" class="volver-btn">Volver al Menú</a>
+
+    <div class="contenido-central">
+        <h2>Ocultar y Mostrar Elementos de Listas</h2>
+
+        <div class="contenedor-listas">
+            <div class="lista-columna">
+                <h3>Usos de JQuery</h3>
+                <ul id="lista-JQuery">
+                    <li>Crear animaciones simples.</li>
+                    <li>Mostrar y ocultar elementos.</li>
+                    <li>Manejar eventos como click y hover.</li>
+                    <li>Editarel contenido del DOM.</li>
+                    <li>Cambiar estilos dinámicamente.</li>
+                    <li>Crear menús desplegables.</li>
+                    <li>Validar formularios.</li>
+                    <li>Hacer sliders de imagenes.</li>
+                    <li>Filtar elementos en pantalla.</li>
+                    <li>Abrir modales o ventanas emergentes.</li>
+                </ul>
+            </div>
+            <div class="lista-columna">
+                <h3>Técnicas y buenas prácticas</h3>
+                <ul id="lista-tecPrac">
+                    <li>Usar $(document).ready().</li>
+                    <li>Encademar metodos.</li>
+                    <li>Usar dinciones cortas y reutilizables.</li>
+                    <li>Aplicar clases con addclass() y toggleClass().</li>
+                    <li>Delegar eventos con .on().</li>
+                    <li>Mantener selectores simples.</li>
+                    <li>Evitar código repetido.</li>
+                    <li>Combinar JQuery con CSS.</li>
+                    <li>Separar el código en archivos.</li>
+                    <li>Enviar efectos muy pesados.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="buttons-grid">
+            <button id="btn-ocultar" class="btn-action">Ocultar todos los ítems</button>
+            <button id="btn-mostrar" class="btn-action">Mostrar todos los ítems</button>
+        </div>
+
+        <script src="ejercicio2.js"></script>
+</body>
+
+</html>

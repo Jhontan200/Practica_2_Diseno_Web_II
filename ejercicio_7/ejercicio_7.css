@@ -1,0 +1,116 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #d6f5b2;
+}
+
+section {
+    border: 1px solid #ccc;
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    text-align: center;
+}
+
+h1 {
+    color: #075511;
+    margin-bottom: 30px;
+}
+
+.controles {
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.contenedor-parrafo {
+    margin-bottom: 25px;
+    padding: 15px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    text-align: left;
+    transition: all 0.5s ease;
+}
+
+.contenedor-parrafo p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.controles button {
+    margin: 0 5px 10px 5px;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9em;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-clase-1 {
+    background-color: #ffc107;
+    color: #343a40;
+}
+
+.btn-clase-2 {
+    background-color: #9400d3;
+    color: white;
+}
+
+.btn-clase-3 {
+    background-color: #ff7f50;
+    color: white;
+}
+
+.btn-normalizar {
+    background-color: #dc3545;
+    color: white;
+}
+
+
+.estilo-a {
+    background-color: #fff3cd;
+    border-color: #ffeeba;
+    color: #664d03;
+    font-style: italic;
+}
+
+.estilo-b {
+    background-color: #e6e0ff;
+    border-color: #d1c4e9;
+    color: #4527a0;
+    font-size: 1.1em;
+    font-weight: 500;
+}
+
+.estilo-c {
+    background-color: #fff0e6;
+    border-color: #ffcc99;
+    color: #b35900;
+    text-transform: uppercase;
+    box-shadow: 0 0 10px rgba(255, 127, 80, 0.5);
+}
+
+.volver-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    background-color: #FFFFFF;
+    color: #175a03;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 0.9em;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.2s;
+}
+
+.volver-btn:hover {
+    background-color: #175a03;
+    color: #FFFFFF;
+}

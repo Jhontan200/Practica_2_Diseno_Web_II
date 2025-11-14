@@ -1,0 +1,89 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+    background-color: #e5fffe;
+}
+
+section {
+    border: none;
+    padding: 30px;
+    max-width: 600px;
+    margin: 0 auto;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    text-align: center;
+}
+
+h1 {
+    color: #0071e2;
+    margin-bottom: 10px;
+}
+
+.instruccion {
+    color: #7f8c8d;
+    font-style: italic;
+    margin-bottom: 30px;
+}
+
+.contenedor-inputs {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.contenedor-inputs label {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: -10px;
+}
+
+.contenedor-inputs input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    font-size: 1.1em;
+    border: 2px solid #5d9cec;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-weight: bold;
+    color: #5d9cec;
+
+    transition: all 0.3s ease-in-out;
+}
+
+.contenedor-inputs input[type="text"]:focus {
+    outline: none;
+    border-color: #e74c3c;
+}
+
+.input-activo {
+    color: #e74c3c !important;
+    border-color: #e74c3c !important;
+    background-color: #fceae8;
+    box-shadow: 0 0 10px rgba(231, 76, 60, 0.5);
+}
+
+.volver-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    background-color: #FFFFFF;
+    color: #0071e2;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 0.9em;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.2s;
+}
+
+.volver-btn:hover {
+    background-color: #0071e2;
+    color: #FFFFFF;
+}

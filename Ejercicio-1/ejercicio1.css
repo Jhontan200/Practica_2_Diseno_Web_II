@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #e2f8ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5%;
+    margin: 0;
+}
+.contenido-central{
+    background-color: #ffffff; 
+    padding: 15px;
+    width: 86%;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+.contenido-central h2{
+    color: #235564;
+}
+.buttons-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.btn-action {
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.9em;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: #FFFFFF;
+    color: #4DB2D1;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.2s;
+}
+
+.btn-action:hover {
+    background-color: #235564;
+    color: #FFFFFF;
+}
+
+.volver-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    background-color: #FFFFFF;
+    color: #4DB2D1;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 0.9em;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.2s;
+}
+
+.volver-btn:hover {
+    background-color: #235564;
+    color: #FFFFFF;
+}
+
+#btn-stop {
+    background-color: #FFFFFF;
+    color: #9F0712;
+}
+#btn-stop:hover {
+    background-color: #63070d;
+    color: #FFFFFF;
+}
+#btn-reset {
+    background-color: #FFFFFF;
+    color: #016630;
+}
+#btn-reset:hover {
+    background-color: #014621;
+    color: #FFFFFF;
+}
+#resultado{
+    margin-top: 20px; 
+    padding: 10px;
+    border-radius: 3px; 
+    background-color: #e2f7fe; 
+    color: #235564; 
+    font-weight: 500; 
+    text-align: center;
+}
+#caja-efectos {
+    width: 200px;
+    height: 100px;
+    background-color: #235564;
+    color: white;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 100px;
+    margin: 20px auto;
+    border-radius: 8px;
+    position: relative;
+    left: 0;
+    opacity: 1;
+}

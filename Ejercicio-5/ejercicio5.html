@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 5 - Manipulación de lista</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.js"
+        integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="ejercicio5.css">
+</head>
+
+<body>
+    <a href="../index.html" class="volver-btn">Volver al Menú</a>
+    <div class="contenido-central">
+        <h2>Lista para manipulación</h2>
+        <div class="contenedor-lista">
+            <h3>Ventajas de JQuery</h3>
+            <ul id="lista-manipulacion">
+                <li class="item-par">Compatibilidad</li>
+                <li class="item-impar">Rapidez</li>
+                <li class="item-par">Flexibilidad</li>
+                <li class="item-impar">Animaciones</li>
+            </ul>
+        </div>
+
+        <div class="buttons-grid">
+            <button id="btn-append" class="btn-action">Añadir al Final</button>
+            <button id="btn-prepend" class="btn-action">Añadir al Inicio</button>
+            <button id="btn-remove" class="btn-action">Eliminar Impares</button>
+            <button id="btn-clone" class="btn-action">Clonar Ítem 2</button>
+            <button id="btn-html" class="btn-action">Cambiar HTML</button>
+            <button id="btn-reset" class="btn-action">Reiniciar Lista</button>
+        </div>
+
+    </div>
+    <script src="ejercicio5.js"></script>
+</body>
+
+</html>
